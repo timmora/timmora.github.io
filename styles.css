@@ -10,6 +10,15 @@
   --footer-color: #4a4a4a;
   --cs-border: rgba(0, 0, 0, 0.1);
 
+  /* Type scale, shared by the case study, About and Blog pages. Exceptions:
+     page titles, the case study folder tab (matches the home page folders)
+     and code blocks. */
+  --fs-heading: clamp(26px, 2.6vw, 32px);
+  --fs-body: clamp(20px, 1.8vw, 22px);
+  --fs-secondary: clamp(18px, 1.5vw, 19px);
+  --fs-small: 15px;
+  --fs-label: 12px;
+
   /* Every page sets viewport-fit=cover, so the page draws under the notch /
      Dynamic Island and the home indicator. These are how far in content has
      to stay to clear them; all 0 on screens without them. */
@@ -1031,15 +1040,15 @@ footer p {
 
 .about-now-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.24em;
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(0,0,0,0.38);
   margin-bottom: 12px;
 }
 
 .about-now-status {
-  font-size: clamp(16px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   font-weight: 300;
   line-height: 1.5;
   margin-bottom: 14px;
@@ -1060,8 +1069,8 @@ footer p {
 }
 
 .about-now-key {
-  font-size: 11px;
-  letter-spacing: 0.22em;
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(0,0,0,0.38);
   width: 76px;
@@ -1069,7 +1078,7 @@ footer p {
 }
 
 .about-now-val {
-  font-size: 14px;
+  font-size: var(--fs-small);
   font-style: italic;
 }
 
@@ -1111,8 +1120,8 @@ footer p {
 
 .about-sec-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.22em;
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(0,0,0,0.38);
   padding-top: 7px;
@@ -1120,9 +1129,9 @@ footer p {
 }
 
 .about-sec-body {
-  font-size: clamp(24px, 2.4vw, 26px);
+  font-size: var(--fs-body);
   font-weight: 300;
-  line-height: 1.78;
+  line-height: 1.7;
   margin: 0;
 }
 
@@ -1137,8 +1146,8 @@ footer p {
 
 .about-values-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.22em;
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(0,0,0,0.38);
   margin-bottom: 10px;
@@ -1152,7 +1161,7 @@ footer p {
 
 .about-chip {
   font-family: "DM Sans", sans-serif;
-  font-size: 14px;
+  font-size: var(--fs-small);
   padding: 5px 13px;
   border: 1px solid rgba(0,0,0,0.18);
   border-radius: 999px;
@@ -1165,7 +1174,7 @@ footer p {
   align-items: center;
   gap: 8px;
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-small);
   font-weight: 600;
   letter-spacing: 0.06em;
   padding: 11px 22px;
@@ -1199,13 +1208,12 @@ footer p {
   transform: translateY(-3px);
 }
 
+/* Same underline as key phrases in the case studies, in the page's sage. */
 .about-highlight {
-  background-color: rgba(161, 188, 152, 0.45);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-  padding: 0 3px;
-  border-radius: 3px;
-  transition: background-color 0.5s ease;
+  text-decoration: underline;
+  text-decoration-color: #A1BC98;
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.18em;
 }
 
 @media (max-width: 960px) {
@@ -1240,8 +1248,8 @@ footer p {
   }
 
   .about-section {
-    grid-template-columns: 60px 1fr;
-    gap: 0 16px;
+    grid-template-columns: 72px 1fr;
+    gap: 0 12px;
   }
   .about-bottom {
     flex-direction: column;
@@ -1994,14 +2002,14 @@ body:has(#blog) {
 }
 
 .envelope-label {
-  font-size: clamp(16px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   font-weight: bold;
   color: #333;
   transition: color 0.5s ease;
 }
 
 .envelope-date {
-  font-size: 12px;
+  font-size: var(--fs-label);
   color: #666;
   transition: color 0.5s ease;
 }
@@ -2094,20 +2102,20 @@ body:has(#blog) {
 .paper-content {
   padding: 28px 24px;
   color: #333;
-  font-size: clamp(24px, 2.4vw, 26px);
+  font-size: var(--fs-body);
   font-weight: 300;
   line-height: 1.7;
 }
 
 .paper-content h3 {
   margin-top: 0;
-  font-size: clamp(22px, 2.5vw, 30px);
+  font-size: var(--fs-heading);
 }
 
 .paper-date {
   font-style: italic;
   color: #888;
-  font-size: 17px;
+  font-size: var(--fs-secondary);
   margin-bottom: 16px;
 }
 
@@ -2126,14 +2134,7 @@ body.case-study-page {
   --muted: #8c887e;
   --border: rgba(24, 22, 20, 0.10);
 
-  /* Type scale. Every case study size comes from here; the two exceptions are
-     the folder tab, which matches the home page folders, and code blocks. */
   --hero-title-size: clamp(56px, 14vw, 180px);
-  --fs-heading: clamp(26px, 2.6vw, 32px);
-  --fs-body: clamp(20px, 1.8vw, 22px);
-  --fs-secondary: clamp(18px, 1.5vw, 19px);
-  --fs-small: 15px;
-  --fs-label: 12px;
 
   /* Project accent defaults; overridden by .theme-* below */
   --accent: #7a7c30;
