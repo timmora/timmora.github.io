@@ -47,44 +47,39 @@
   </div>
 </header>
 
-<section class="hero">
+<section class="hero is-inline">
   <p class="hero-meta">Client Site &nbsp;·&nbsp; 2026</p>
   <h1 class="hero-title">Jenny Figment</h1>
-  <p class="hero-sub">One site, three audiences: a seven-year-old, <br> a parent, and a librarian with a booking budget.</p>
+  <p class="hero-sub">One site, three audiences: a seven-year-old, a parent, and a librarian with a booking budget.</p>
 </section>
 
 <div class="cs-banner">
   <img src="images/jennyfigment/banner.webp" alt="Two browser windows side by side: the jennyfigment.com homepage reading Simple stories, BIG imagination over lined-paper texture with the Lucky Penny card taped up beside it, and behind it the hot pink Imagination Zone landing for kids" decoding="async" fetchpriority="high">
 </div>
 
-<section class="cs-summary">
+<section class="cs-summary is-folder">
+  <p class="cs-folder-tab">At a glance</p>
   <div class="cs-summary-inner">
-    <p class="cs-summary-eyebrow">At a glance</p>
     <div class="cs-summary-grid">
       <div>
         <p class="cs-summary-label">Problem</p>
-        <p class="cs-summary-val">A children's author's site had grown a page at a time as each book came out, until one flat menu was being asked to serve three people at once: a kid looking for something to play with, a parent deciding what to buy, and a school librarian trying to work out whether an author visit fits their budget.</p>
+        <p class="cs-summary-val">The old site grew a page at a time with each new book, until one flat menu had to serve every kind of visitor.</p>
       </div>
       <div>
         <p class="cs-summary-label">What I built</p>
-        <p class="cs-summary-val">A 16-page site with no framework and no dependencies. A CSS design system with per-audience theming, five interactive activities for kids, a bilingual book page, two forms, and a dependency-free build step that keeps the header and footer identical across every page.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">My role</p>
-        <p class="cs-summary-val">Solo, and every part of it: interviewing the client, the information architecture, the visual design, the whole front end, the deployment, and the second engagement four months later when a new book needed a home.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">Where it landed</p>
-        <p class="cs-summary-val">Live at jennyfigment.com. Five months, 51 commits, and roughly half of the final stretch spent on things no visitor will ever see.</p>
+        <p class="cs-summary-val">A hand-coded site with a path for each audience, five activities for kids, and a bilingual book page.</p>
       </div>
     </div>
     <div class="cs-summary-foot">
+      <div>
+        <p class="cs-summary-label">My role</p>
+        <p class="cs-summary-fact">Solo: design, front end, deployment</p>
+      </div>
+      <div>
+        <p class="cs-summary-label">Where it landed</p>
+        <p class="cs-summary-fact">Live, after five months</p>
+      </div>
       <a class="cs-cta" href="https://jennyfigment.com" target="_blank" rel="noopener">Visit jennyfigment.com ↗</a>
-      <span class="cs-chip">Vanilla JS</span>
-      <span class="cs-chip">Canvas API</span>
-      <span class="cs-chip">CSS Design System</span>
-      <span class="cs-chip">Node</span>
-      <span class="cs-chip">Apache</span>
     </div>
   </div>
 </section>
@@ -113,12 +108,12 @@
     <main class="main-col" id="main-content" tabindex="-1">
 
       <section id="cs-ov" class="cs-section reveal">
-        <p class="section-head">Overview</p>
+        <h2 class="section-head">Overview</h2>
         <p class="overview-text">Jennifer Hayes writes the Jenny Figment books. Her site has to sell books, but it also has to book school visits, hand teachers a lesson plan they can print, and give a seven-year-old something to do that isn't a purchase. I rebuilt it as <strong>three tracks running off one design system</strong>, hand-written in HTML, CSS, and JavaScript with nothing else in the stack.</p>
       </section>
 
       <section id="cs-ba" class="cs-section reveal">
-        <p class="section-head">Before → after</p>
+        <h2 class="section-head">Before → after</h2>
         <p class="body-text">The clearest way to show what changed isn't a screenshot, it's the menu. Everything else on this page follows from the difference between these two lists.</p>
 
         <div class="cs-compare">
@@ -172,7 +167,7 @@
       </section>
 
       <section id="cs-in" class="cs-section reveal">
-        <p class="section-head">Inside the site</p>
+        <h2 class="section-head">Inside the site</h2>
         <p class="body-text">The Kids Zone is the part I'd point at first. It's <strong>four activities tied to four characters from the books</strong> — a coloring canvas, a joke generator, a recipe stepper, and a Q&amp;A with Jenny herself — and it's deliberately walled off from the rest of the site. It gets its own color, its own root class, a rounder typeface, and a confirmation modal on any outbound link, so a kid clicking something that leads off-site gets asked first.</p>
 
         <p class="body-text">The coloring canvas is the hardest of the four to get right, and the one where the decisions are easiest to see.</p>
@@ -229,14 +224,14 @@
       </section>
 
       <section id="cs-pr" class="cs-section reveal">
-        <p class="section-head">The problem</p>
+        <h2 class="section-head">The problem</h2>
         <p class="body-text">The site I inherited had done its job. It had grown a page at a time as books came out, which is how most author sites end up — each launch adds a link, nobody ever removes one, and after four books the menu is a list of everything that has ever happened.</p>
         <p class="body-text"><strong>What it couldn't do was tell its visitors apart.</strong> Every page was reachable from the same flat row of links, in the same order, in the same voice, whether you were a child looking for a game or a media specialist trying to find a booking rate. The most valuable thing on the whole site — the review quotes and press coverage that actually sell books and win school visits — sat in the middle of that list with no more prominence than anything else.</p>
         <p class="body-text">So the brief I wrote for myself wasn't "make it look better." It was: <strong>work out who actually shows up here, what each of them came to do</strong>, and give each one a path that doesn't make them wade through the other two. Everything else — the design system, the activities, the color themes — came out of answering that.</p>
       </section>
 
       <section id="cs-hl" class="cs-section reveal">
-        <p class="section-head">Highlights</p>
+        <h2 class="section-head">Highlights</h2>
         <ul class="highlights">
           <li class="highlight-item"><span class="h-num">01</span><p class="h-text"><strong>Audience-based IA:</strong> three tracks instead of one menu. Kids Zone is sequestered behind its own theme and its own root class, with a confirmation modal intercepting outbound links so a child gets asked before they leave the site.</p></li>
           <li class="highlight-item"><span class="h-num">02</span><p class="h-text"><strong>A design system in plain CSS</strong> — around sixty custom properties, a fully fluid clamp() type scale, and five character accent colors. A single page-accent variable gives Books, Educators, and Kids Zone distinct color moods without a second copy of any component.</p></li>
@@ -247,7 +242,7 @@
       </section>
 
       <section id="cs-uh" class="cs-section reveal">
-        <p class="section-head">Under the hood</p>
+        <h2 class="section-head">Under the hood</h2>
         <p class="body-text"><strong>There is no framework here, and no build step for the JavaScript</strong> — nine files, 1,133 lines, loaded with plain script tags. That was a deliberate constraint. The site is hosted on shared cPanel hosting and will outlive my involvement with it, so I wanted something that a future developer could open and understand without first installing anything, and that wouldn't break because a dependency moved on without me.</p>
         <p class="body-text">The cost of that choice shows up immediately in the header and footer, which have to be <strong>identical across all seventeen pages</strong> and have no include mechanism to make them so. That problem is old enough to have a boring solution, and I wrote the boring one.</p>
 
@@ -281,14 +276,14 @@
       </section>
 
       <section id="cs-rf" class="cs-section reveal">
-        <p class="section-head">Reflection</p>
+        <h2 class="section-head">Reflection</h2>
         <p class="body-text">The thing I'd change first is the one I already know about. There are no responsive images anywhere on this site, no srcset, and no lazy loading — and <strong>it ships 39MB of assets</strong>, including a 5.7MB illustration and a 3MB book cover that also serves as the social preview image. On a school's wifi that's a real cost, and it's the gap between a site that works and a site that's actually fast. I know exactly what the fix is; I ran out of engagement before I did it.</p>
         <p class="body-text"><strong>The design system is what I'd keep.</strong> Committing to custom properties and one page-accent variable early meant that when a fifth book arrived four months later with a bilingual requirement nobody had planned for, adding it was a new page and a set of tokens rather than a rewrite. That's the first time I've built something where coming back to it months later was genuinely easy, and it was a lesson in the value of deciding things once, properly, at the start.</p>
         <p class="body-text"><strong>The other lesson was about scope.</strong> This was five months of part-time work for a client who is a friend's mother, agreed on a handshake, with no written scope and no deposit. The site is something I'm proud of. The way I ran the project is the part I'd do differently, and I've since written down what's included, what isn't, and what happens when it changes.</p>
       </section>
 
       <section id="cs-ts" class="cs-section reveal">
-        <p class="section-head">Tech stack</p>
+        <h2 class="section-head">Tech stack</h2>
         <div class="stack-list">
           <span class="stack-tag">HTML5</span><span class="stack-tag">CSS Custom Properties</span><span class="stack-tag">Vanilla JS</span><span class="stack-tag">Canvas API</span><span class="stack-tag">IntersectionObserver</span><span class="stack-tag">Node.js</span><span class="stack-tag">Apache</span><span class="stack-tag">cPanel</span><span class="stack-tag">Formspree</span>
         </div>

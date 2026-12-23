@@ -46,7 +46,7 @@
     </nav>
   </div>
 </header>
-<section class="hero">
+<section class="hero is-inline">
   <p class="hero-meta">UIUC IDEA Lab &nbsp;·&nbsp; 2026</p>
   <h1 class="hero-title">HoloOrbits</h1>
   <p class="hero-sub">Turning a single-player orbital mechanics sim into something students have to solve together.</p>
@@ -56,33 +56,28 @@
   <img src="images/holoorbits/hero.png" alt="HoloOrbits shuttle boarding screen: pick a shuttle color while Nova, the ship's AI, greets the crew" decoding="async" fetchpriority="high">
 </div>
 
-<section class="cs-summary">
+<section class="cs-summary is-folder">
+  <p class="cs-folder-tab">At a glance</p>
   <div class="cs-summary-inner">
-    <p class="cs-summary-eyebrow">At a glance</p>
     <div class="cs-summary-grid">
       <div>
         <p class="cs-summary-label">Problem</p>
-        <p class="cs-summary-val">The original sim was single-player and passive. Students moved through orbital mechanics scenarios by clicking past them, not by reasoning about them.</p>
+        <p class="cs-summary-val">Students clicked past the physics instead of reasoning about it, and nothing in the sim gave them a reason to talk.</p>
       </div>
       <div>
         <p class="cs-summary-label">What I built</p>
-        <p class="cs-summary-val">A redesign around real collaboration: differentiated analyst roles, a shared objective, group consensus votes, and accuracy feedback tied to the physics.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">My role</p>
-        <p class="cs-summary-val">UX Lead on a team of 4. Navigation, the multiplayer mechanic, and in-game feedback, from Figma through the pilot.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">Where it landed</p>
-        <p class="cs-summary-val">Piloted with 5 students, rated 4.8–5/5 on collaboration, teamwork, and navigation clarity, then handed back to the lab.</p>
+        <p class="cs-summary-val">A multiplayer redesign with distinct roles, group votes, and accuracy feedback tied to the physics.</p>
       </div>
     </div>
     <div class="cs-summary-foot">
-      <span class="cs-chip">Unity</span>
-      <span class="cs-chip">WebGL</span>
-      <span class="cs-chip">C#</span>
-      <span class="cs-chip">Figma</span>
-      <span class="cs-chip">Photon Realtime</span>
+      <div>
+        <p class="cs-summary-label">My role</p>
+        <p class="cs-summary-fact">UX Lead on a team of 4</p>
+      </div>
+      <div>
+        <p class="cs-summary-label">Where it landed</p>
+        <p class="cs-summary-fact">Piloted with 5 students, rated 4.8–5/5</p>
+      </div>
     </div>
   </div>
 </section>
@@ -112,11 +107,11 @@
     </aside>
     <main class="main-col" id="main-content" tabindex="-1">
       <section id="cs-ov" class="cs-section reveal">
-        <p class="section-head">Overview</p>
+        <h2 class="section-head">Overview</h2>
         <p class="overview-text">HoloOrbits is a browser-based multiplayer sim where secondary school students work together in real time to solve orbital mechanics challenges. <strong>As UX Lead on a 4-person team</strong>, I led the redesign of the navigation, the collaborative mechanics, and the in-game feedback, basically turning it <strong>from a passive simulation into something students actually had to problem-solve through together</strong>.</p>
       </section>
       <section id="cs-in" class="cs-section reveal">
-        <p class="section-head">Inside HoloOrbits</p>
+        <h2 class="section-head">Inside HoloOrbits</h2>
         <div class="cs-panel">
           <p class="cs-panel-eyebrow">Redesigned for collaboration</p>
           <div class="cs-panel-grid cs-panel-grid-3">
@@ -166,21 +161,21 @@
         </div>
       </section>
       <section id="cs-ch" class="cs-section reveal">
-        <p class="section-head">The challenge</p>
+        <h2 class="section-head">The challenge</h2>
         <p class="body-text">The original HoloOrbits was developed as a single-player experience meant to be played by students individually, with collaboration only happening outside of the experience. When students loaded it up, they moved through a series of orbital mechanics scenarios, and clicked through prompts. This worked, but students weren't really engaging with the physics in the way that the lab wanted them to, they were just <strong>clicking through without really thinking about it much</strong>.</p>
         <p class="body-text">Two things were broken. <strong>First, it was passive:</strong> prompts just told students what was happening instead of making them figure it out. <strong>Second, it was solo:</strong> no reason to talk to anyone, no shared objective, nothing to actually disagree about. Students were prompted to discuss the activities off the app, but there was no real collaboration embedded in the experience.</p>
         <p class="body-text">So the redesign question became: <strong>what does real collaboration actually look like in a physics simulation?</strong> We wanted to move away from the two people staring at the same screen aspect by creating shared decisions that actually matter to the outcome.</p>
         <p class="callout">"There's a difference between two students watching the same simulation and two students disagreeing about what to do next. We wanted the second one."</p>
       </section>
       <section id="cs-ap" class="cs-section reveal">
-        <p class="section-head">My approach</p>
+        <h2 class="section-head">My approach</h2>
         <p class="body-text">I led UX from Figma all the way to the pilot, working closely with one teammate on the final build. My focus was three interlocking problems: <strong>navigation, the multiplayer mechanic, and in-game feedback</strong>.</p>
         <p class="body-text">Navigation was the first fix. The original flow was linear and kind of opaque, students didn't know where they were in the experience or what success even looked like, so I redesigned it to <strong>make progress legible and the objective clear before anyone made a decision</strong>. I added a mini map to help students navigate the ship, and a clear objective banner to point the crew to the next group activity.</p>
         <p class="body-text">For the multiplayer mechanic, I gave students <strong>differentiated roles within each scenario</strong>. Instead of two people controlling the same thing, I went for distinct responsibilities that actually require coordinating to finish the objective. That's what forces the communication.</p>
         <p class="body-text">And for feedback, passive prompts got replaced with <strong>a structured accuracy system tied to the actual physics</strong> of what a student just did. For example, how close was the trajectory to the target orbit, and why that mattered.</p>
       </section>
       <section id="cs-ko" class="cs-section reveal">
-        <p class="section-head">Key outcomes</p>
+        <h2 class="section-head">Key outcomes</h2>
         <ul class="highlights">
           <li class="highlight-item"><span class="h-num">01</span><p class="h-text">Redesigned the whole experience for real classroom use, <strong>shifting it from single-player to multiplayer</strong>, where students work toward shared objectives with roles that depend on each other.</p></li>
           <li class="highlight-item"><span class="h-num">02</span><p class="h-text">Replaced passive prompts with <strong>a structured accuracy feedback system</strong>, so students get a real response to their physics decisions instead of just being told a story about what's happening.</p></li>
@@ -188,7 +183,7 @@
         </ul>
       </section>
       <section id="cs-pi" class="cs-section reveal">
-        <p class="section-head">The pilot</p>
+        <h2 class="section-head">The pilot</h2>
         <p class="body-text"><strong>We ran a structured pilot with college students.</strong> Admittedly, this isn't HoloOrbits' actual target audience, but it's close enough to validate the core mechanics and surface friction in the new collaboration model.</p>
         <p class="body-text">We built the session around a few specific questions. Would students get the differentiated roles without being told? Would the accuracy feedback actually change their approach, or would they just ignore it? Were there spots in the flow where both players got stuck?</p>
         <p class="body-text">The results were mostly good, and useful in several ways. Students picked up their roles faster than expected once they saw the objective screen. <strong>The accuracy feedback actually got students talking</strong>, turning to each other to figure out what the numbers meant, which is exactly the behavior we were designing for. <strong>The main friction point was the transition between scenarios</strong>, and we fixed that in the final round of changes.</p>
@@ -212,12 +207,12 @@
         </div>
       </section>
       <section id="cs-rf" class="cs-section reveal">
-        <p class="section-head">Reflection</p>
+        <h2 class="section-head">Reflection</h2>
         <p class="body-text">The moment that made the whole semester worth it was <strong>watching two students argue about which trajectory correction to use</strong>. They were wrong about the physics, but they were genuinely arguing about it, treating it like a real problem with a real answer. That was basically the whole design goal, so seeing it play out in the pilot was a really rewarding experience.</p>
         <p class="body-text">Working on an educational game changed how I think about engagement. In a consumer app, engagement means return visits and session length. In a classroom sim, <strong>it means whether a student is actually thinking</strong>. Designing for real cognitive engagement, not just a satisfying UI, was a genuinely different kind of problem, and I found it really compelling and something I carried over into my work on Ordo.</p>
       </section>
       <section id="cs-ts" class="cs-section reveal">
-        <p class="section-head">Tech stack</p>
+        <h2 class="section-head">Tech stack</h2>
         <div class="stack-list">
           <span class="stack-tag">Unity</span><span class="stack-tag">WebGL</span><span class="stack-tag">C#</span><span class="stack-tag">Figma</span><span class="stack-tag">Photon Realtime</span>
         </div>

@@ -2125,7 +2125,15 @@ body.case-study-page {
   --bg2: #EDE9DF;
   --muted: #8c887e;
   --border: rgba(24, 22, 20, 0.10);
-  --hero-title-size: clamp(44px, 14vw, 180px);
+
+  /* Type scale. Every case study size comes from here; the two exceptions are
+     the folder tab, which matches the home page folders, and code blocks. */
+  --hero-title-size: clamp(56px, 14vw, 180px);
+  --fs-heading: clamp(26px, 2.6vw, 32px);
+  --fs-body: clamp(20px, 1.8vw, 22px);
+  --fs-secondary: clamp(18px, 1.5vw, 19px);
+  --fs-small: 15px;
+  --fs-label: 12px;
 
   /* Project accent defaults; overridden by .theme-* below */
   --accent: #7a7c30;
@@ -2179,7 +2187,6 @@ body.case-study-page.theme-brandle {
   --band: #DDE7B1;
   --panel: #F4F7E9;
   --accent-dark: #4E5A19;
-  --hero-title-size: clamp(44px, 15vw, 200px);
 }
 
 body.case-study-page.theme-holoorbits {
@@ -2188,7 +2195,6 @@ body.case-study-page.theme-holoorbits {
   --band: #B1BBE7;
   --panel: #E9EBF7;
   --accent-dark: #19255A;
-  --hero-title-size: clamp(40px, 10vw, 140px);
 }
 
 /* Zero out default UA margins/padding for case-study layout content.
@@ -2229,7 +2235,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .hero-meta {
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent);
@@ -2298,7 +2304,7 @@ body.case-study-page.theme-holoorbits {
   position: relative;
   z-index: 1;
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -2307,7 +2313,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-media-title {
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2351,7 +2357,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-panel-eyebrow {
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2399,7 +2405,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-panel-item-title {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2408,7 +2414,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-panel-item-desc {
   font-family: "DM Sans", sans-serif;
-  font-size: 13px;
+  font-size: var(--fs-small);
   font-weight: 400;
   line-height: 1.5;
   color: rgba(255, 255, 255, 0.8);
@@ -2444,7 +2450,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-bean-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -2494,7 +2500,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-arch-name {
   font-family: "Instrument Serif", serif;
-  font-size: clamp(17px, 1.75vw, 21px);
+  font-size: var(--fs-secondary);
 }
 
 .case-study-page .cs-arch-box-accent .cs-arch-name {
@@ -2503,7 +2509,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-arch-meta {
   font-family: "Courier New", monospace;
-  font-size: 12px;
+  font-size: var(--fs-label);
   line-height: 1.65;
   color: var(--muted);
   margin-top: 6px;
@@ -2514,7 +2520,7 @@ body.case-study-page.theme-holoorbits {
   flex-direction: column;
   gap: 6px;
   font-family: "Courier New", monospace;
-  font-size: 12px;
+  font-size: var(--fs-label);
 }
 
 .case-study-page .cs-arch-route {
@@ -2525,7 +2531,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-arch-note {
   font-family: "Courier New", monospace;
-  font-size: 11px;
+  font-size: var(--fs-label);
   line-height: 1.6;
   color: var(--muted);
   margin-top: 14px;
@@ -2546,7 +2552,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .cs-arch-arrow-label {
   font-family: "Courier New", monospace;
-  font-size: 11px;
+  font-size: var(--fs-label);
   color: var(--muted);
   text-align: center;
   line-height: 1.4;
@@ -2586,7 +2592,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .sidebar-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: normal;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -2595,26 +2601,33 @@ body.case-study-page.theme-holoorbits {
 }
 
 .case-study-page .sidebar-val {
-  font-size: clamp(17px, 1.9vw, 23px);
+  font-size: var(--fs-small);
   font-weight: 300;
   color: var(--text);
   line-height: 1.5;
 }
 
 .case-study-page .section-head {
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: normal;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--muted);
+  font-family: 'Instrument Serif', serif;
+  font-size: var(--fs-heading);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  text-align: left;
+  padding-top: 0;
   margin-bottom: 20px;
 }
 
+/* The site-wide h2 carries a small centered rule; these don't. */
+.case-study-page .section-head::before {
+  content: none;
+}
+
 .case-study-page .overview-text {
-  font-size: clamp(24px, 2.4vw, 26px);
+  font-size: var(--fs-body);
   font-weight: 300;
-  line-height: 1.78;
+  line-height: 1.7;
   color: var(--text);
   margin-bottom: 56px;
 }
@@ -2639,7 +2652,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .h-num {
   font-family: 'Instrument Serif', serif;
-  font-size: clamp(16px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   color: var(--accent);
   font-weight: 700;
   flex-shrink: 0;
@@ -2648,7 +2661,7 @@ body.case-study-page.theme-holoorbits {
 }
 
 .case-study-page .h-text {
-  font-size: clamp(16px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   color: var(--text);
   line-height: 1.65;
 }
@@ -2661,7 +2674,7 @@ body.case-study-page.theme-holoorbits {
 }
 
 .case-study-page .stack-tag {
-  font-size: 15px;
+  font-size: var(--fs-small);
   padding: 5px 13px;
   border-radius: 6px;
   background: var(--bg2);
@@ -2671,9 +2684,9 @@ body.case-study-page.theme-holoorbits {
 }
 
 .case-study-page .body-text {
-  font-size: clamp(24px, 2.4vw, 26px);
+  font-size: var(--fs-body);
   font-weight: 300;
-  line-height: 1.82;
+  line-height: 1.7;
   color: var(--text);
   margin-bottom: 20px;
 }
@@ -2694,7 +2707,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .callout {
   font-family: 'Instrument Serif', serif;
-  font-size: clamp(28px, 3.2vw, 34px);
+  font-size: var(--fs-heading);
   font-style: italic;
   line-height: 1.5;
   padding: 28px 0;
@@ -2720,7 +2733,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .quote-card p {
   font-family: 'Instrument Serif', serif;
-  font-size: clamp(17px, 1.8vw, 22px);
+  font-size: var(--fs-secondary);
   font-style: italic;
   line-height: 1.5;
   color: var(--text);
@@ -2730,7 +2743,7 @@ body.case-study-page.theme-holoorbits {
 .case-study-page .quote-card cite {
   font-family: "DM Sans", sans-serif;
   font-style: normal;
-  font-size: 12px;
+  font-size: var(--fs-label);
   letter-spacing: 0.06em;
   color: var(--muted);
 }
@@ -2751,7 +2764,7 @@ body.case-study-page.theme-holoorbits {
 .case-study-page .case-nav-link {
   font-family: "DM Sans", sans-serif;
   font-weight: bold;
-  font-size: 14px;
+  font-size: var(--fs-small);
   color: var(--muted);
   transition: color 0.2s ease, transform 0.25s ease;
   display: flex;
@@ -2774,7 +2787,7 @@ body.case-study-page.theme-holoorbits {
 .case-study-page .case-nav-label {
   font-family: "DM Sans", sans-serif;
   font-weight: normal;
-  font-size: 11px;
+  font-size: var(--fs-label);
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--muted);
@@ -2783,7 +2796,7 @@ body.case-study-page.theme-holoorbits {
 
 .case-study-page .case-nav-title {
   font-family: 'Instrument Serif', serif;
-  font-size: clamp(16px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   color: var(--text);
 }
 
@@ -2885,13 +2898,31 @@ nav a:active,
 /* Hero subtitle — one line of plain-language framing under the title. */
 .case-study-page .hero-sub {
   font-family: "DM Sans", sans-serif;
-  font-size: clamp(18px, 1.8vw, 22px);
+  font-size: var(--fs-secondary);
   font-weight: 300;
   line-height: 1.5;
   color: var(--muted);
   max-width: 640px;
   margin-bottom: 8px;
   animation: heroIn 0.4s ease both 0.25s;
+}
+
+/* Tagline shares the title's baseline, set against the right edge.
+   Stacks as usual on narrow screens. */
+@media (min-width: 861px) {
+  .case-study-page .hero.is-inline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    align-items: last baseline;
+    justify-content: space-between;
+    column-gap: 48px;
+  }
+
+  .case-study-page .hero.is-inline .hero-meta { flex-basis: 100%; }
+  /* Long taglines wrap in a narrow column; if even that has no room beside
+     the title, it drops below, left-aligned. */
+  .case-study-page .hero.is-inline .hero-sub { max-width: 340px; text-wrap: balance; }
 }
 
 /* Banner. Sits on white so a screenshot with its own background doesn't
@@ -2932,6 +2963,8 @@ nav a:active,
   max-width: 1320px;
   margin: 0 auto 64px;
   padding: 0 56px;
+  /* Follows the banner (0.3s) so the hero loads top to bottom. */
+  animation: heroIn 0.5s ease both 0.4s;
 }
 
 .case-study-page .cs-summary-inner {
@@ -2939,16 +2972,6 @@ nav a:active,
   border-radius: 16px;
   background: var(--panel);
   padding: 34px 38px 30px;
-}
-
-.case-study-page .cs-summary-eyebrow {
-  font-family: "DM Sans", sans-serif;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 26px;
 }
 
 .case-study-page .cs-summary-grid {
@@ -2959,7 +2982,7 @@ nav a:active,
 
 .case-study-page .cs-summary-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 10px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -2968,7 +2991,7 @@ nav a:active,
 }
 
 .case-study-page .cs-summary-val {
-  font-size: clamp(17px, 1.75vw, 21px);
+  font-size: var(--fs-secondary);
   font-weight: 300;
   line-height: 1.6;
 }
@@ -2985,7 +3008,7 @@ nav a:active,
 
 .case-study-page .cs-cta {
   font-family: "DM Sans", sans-serif;
-  font-size: 14px;
+  font-size: var(--fs-small);
   font-weight: 600;
   padding: 12px 24px;
   border-radius: 999px;
@@ -2997,14 +3020,63 @@ nav a:active,
 
 .case-study-page .cs-cta:hover { background: var(--accent-dark); }
 
-.case-study-page .cs-chip {
-  font-family: 'Courier New', monospace;
-  font-size: 13px;
-  padding: 6px 12px;
-  border-radius: 6px;
-  background: rgba(255, 255, 255, 0.6);
-  border: 1px solid var(--border);
-  color: #6b675f;
+/* Folder version of the summary: a solid project-color folder whose tab
+   overlaps the bottom of the banner, so the devices look tucked inside. */
+.case-study-page .is-folder .cs-folder-tab {
+  position: absolute;
+  bottom: 100%;
+  left: 56px;
+  padding: 10px 30px 6px;
+  border-radius: 10px 10px 0 0;
+  background: var(--band);
+  color: #333;
+  font-size: clamp(19px, 2.1vw, 25px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.case-study-page .is-folder .cs-summary-inner {
+  border: 0;
+  border-radius: 0 12px 12px 12px;
+  background: var(--band);
+  padding: 40px 44px 34px;
+  box-shadow: 0 8px 40px var(--shadow);
+}
+
+.case-study-page .is-folder .cs-summary-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 64px;
+}
+
+.case-study-page .is-folder .cs-summary-label {
+  font-size: var(--fs-label);
+  letter-spacing: 0.16em;
+  color: var(--accent-dark);
+}
+
+.case-study-page .is-folder .cs-summary-val {
+  font-size: var(--fs-secondary);
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.case-study-page .is-folder .cs-summary-foot {
+  /* Top-aligned so the labels share a line even when the pills wrap. */
+  align-items: flex-start;
+  gap: 24px 40px;
+  margin-top: 36px;
+  border-top-color: rgba(24, 22, 20, 0.18);
+}
+
+.case-study-page .is-folder .cs-summary-fact {
+  font-size: var(--fs-secondary);
+  line-height: 1.4;
+}
+
+.case-study-page .is-folder .cs-cta {
+  align-self: center;
+  margin-left: auto;
+  margin-right: 0;
 }
 
 /* — sticky contents rail — */
@@ -3019,7 +3091,7 @@ nav a:active,
 
 .case-study-page .cs-rail-head {
   font-family: "DM Sans", sans-serif;
-  font-size: 10px;
+  font-size: var(--fs-label);
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--rail-label);
@@ -3034,7 +3106,7 @@ nav a:active,
   justify-content: flex-start;
   gap: 11px;
   font-family: "DM Sans", sans-serif;
-  font-size: 13px;
+  font-size: var(--fs-small);
   color: var(--muted);
   padding: 7px 0;
   transition: color 0.25s ease;
@@ -3077,14 +3149,14 @@ nav a:active,
 }
 
 .case-study-page .cs-rail-meta .sidebar-label {
-  font-size: 10px;
+  font-size: var(--fs-label);
   letter-spacing: 0.2em;
   color: var(--rail-label);
   margin-bottom: 6px;
 }
 
 .case-study-page .cs-rail-meta .sidebar-val {
-  font-size: 15px;
+  font-size: var(--fs-small);
   color: #504c45;
   margin-bottom: 16px;
 }
@@ -3129,7 +3201,7 @@ nav a:active,
   gap: 12px;
   margin-bottom: 16px;
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
 }
 
 .case-study-page .cs-compare-when {
@@ -3167,7 +3239,7 @@ nav a:active,
 
 .case-study-page .cs-compare-desc {
   font-family: "DM Sans", sans-serif;
-  font-size: 14px;
+  font-size: var(--fs-small);
   font-weight: 300;
   line-height: 1.6;
   color: #6b675f;
@@ -3192,7 +3264,7 @@ nav a:active,
   margin: 0;
   padding: 4px 14px;
   font-family: "DM Sans", sans-serif;
-  font-size: 13.5px;
+  font-size: var(--fs-small);
   font-weight: 300;
   line-height: 1.5;
   border-radius: 9px;
@@ -3216,7 +3288,7 @@ nav a:active,
 .case-study-page .cs-ia-group {
   display: block;
   margin-bottom: 4px;
-  font-size: 10.5px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -3246,7 +3318,7 @@ nav a:active,
 
 .case-study-page .cs-change-label {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -3255,7 +3327,7 @@ nav a:active,
 }
 
 .case-study-page .cs-change-text {
-  font-size: clamp(18px, 1.7vw, 20px);
+  font-size: var(--fs-secondary);
   font-weight: 300;
   line-height: 1.65;
 }
@@ -3313,7 +3385,7 @@ nav a:active,
   background: var(--accent);
   color: #fff;
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   font-weight: 700;
   display: flex;
   align-items: center;
@@ -3344,7 +3416,7 @@ nav a:active,
 
 .case-study-page .cs-note-num {
   font-family: "DM Sans", sans-serif;
-  font-size: 11px;
+  font-size: var(--fs-label);
   font-weight: 700;
   color: var(--accent);
   flex-shrink: 0;
@@ -3353,7 +3425,7 @@ nav a:active,
 
 .case-study-page .cs-note-text {
   font-family: "DM Sans", sans-serif;
-  font-size: 14px;
+  font-size: var(--fs-small);
   font-weight: 300;
   line-height: 1.6;
   color: #504c45;
@@ -3374,7 +3446,7 @@ nav a:active,
 
 .case-study-page .cs-shots-title {
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -3401,7 +3473,7 @@ nav a:active,
 
 .case-study-page .cs-shot-cap {
   font-family: "DM Sans", sans-serif;
-  font-size: 13.5px;
+  font-size: var(--fs-small);
   font-weight: 300;
   line-height: 1.55;
   color: #6b675f;
@@ -3435,7 +3507,7 @@ nav a:active,
 
 .case-study-page .cs-deep summary {
   font-family: "DM Sans", sans-serif;
-  font-size: 12px;
+  font-size: var(--fs-label);
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -3459,7 +3531,7 @@ nav a:active,
 
 .case-study-page .cs-deep-text {
   font-family: "DM Sans", sans-serif;
-  font-size: 15px;
+  font-size: var(--fs-small);
   font-weight: 300;
   line-height: 1.7;
   color: #504c45;
@@ -3587,6 +3659,11 @@ nav a:active,
 @media (max-width: 860px) {
   .case-study-page .cs-summary { padding: 0 24px; }
   .case-study-page .cs-summary-inner { padding: 26px 24px 24px; }
+  .case-study-page .is-folder .cs-folder-tab { left: 24px; padding: 8px 22px 4px; }
+  .case-study-page .is-folder .cs-summary-inner { padding: 28px 24px 26px; }
+  .case-study-page .is-folder .cs-summary-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .case-study-page .is-folder .cs-summary-foot { gap: 20px 40px; margin-top: 28px; }
+  .case-study-page .is-folder .cs-cta { align-self: flex-start; margin-left: 0; }
   .case-study-page .cs-banner { width: calc(100% - 96px); }
 
   .case-study-page .cs-compare {
@@ -3604,7 +3681,6 @@ nav a:active,
   }
 
   .case-study-page .cs-change-label { padding-top: 0; }
-  .case-study-page .cs-change-text { font-size: 18px; }
 
   /* Pins are positioned as percentages of a wide screenshot; below this
      width they collide, and the numbered notes carry the same content. */

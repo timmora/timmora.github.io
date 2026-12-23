@@ -46,7 +46,7 @@
     </nav>
   </div>
 </header>
-<section class="hero">
+<section class="hero is-inline">
   <p class="hero-meta">Word Game &nbsp;·&nbsp; 2024 / 2026</p>
   <h1 class="hero-title">Brandle</h1>
   <p class="hero-sub">A class project I pitched in 2024, then came back to two years later to finish on my own.</p>
@@ -56,34 +56,29 @@
   <img src="images/brandle/hero.png" alt="Brandle shown in two browser windows: the difficulty-select screen and a completed puzzle with a Correct! result" decoding="async" fetchpriority="high">
 </div>
 
-<section class="cs-summary">
+<section class="cs-summary is-folder">
+  <p class="cs-folder-tab">At a glance</p>
   <div class="cs-summary-inner">
-    <p class="cs-summary-eyebrow">At a glance</p>
     <div class="cs-summary-grid">
       <div>
         <p class="cs-summary-label">Problem</p>
-        <p class="cs-summary-val">Brandle was built by a team of four in one semester of CS 222 at UIUC, and it only ever ran on our laptops. I wanted to find out if it could hold up as a real game, with me as the only one maintaining it.</p>
+        <p class="cs-summary-val">Our class project only ever ran on our laptops. Could it hold up as a real game, with me as the only one maintaining it?</p>
       </div>
       <div>
         <p class="cs-summary-label">What I built</p>
-        <p class="cs-summary-val">A daily guessing game where you name the mystery brand from five attributes, with graduated, directional feedback, three difficulties, and brand data that updates itself.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">My role</p>
-        <p class="cs-summary-val">2024: came up with the idea and led the frontend. 2026: forked the repo and rebuilt it solo. New backend, game logic, feedback algorithm, data pipeline, and deployment.</p>
-      </div>
-      <div>
-        <p class="cs-summary-label">Where it landed</p>
-        <p class="cs-summary-val">Live on Vercel with a Supabase backend. Daily, unlimited, and by-category modes, hints, streaks, and a share grid.</p>
+        <p class="cs-summary-val">A daily guessing game with five clues per guess, three difficulties, and brand data that updates itself.</p>
       </div>
     </div>
     <div class="cs-summary-foot">
+      <div>
+        <p class="cs-summary-label">My role</p>
+        <p class="cs-summary-fact">Team frontend lead, then solo developer</p>
+      </div>
+      <div>
+        <p class="cs-summary-label">Where it landed</p>
+        <p class="cs-summary-fact">Live, with daily and unlimited modes</p>
+      </div>
       <a class="cs-cta" href="https://brandle-iota.vercel.app/" target="_blank" rel="noopener">Play Brandle ↗</a>
-      <span class="cs-chip">React 18</span>
-      <span class="cs-chip">Supabase</span>
-      <span class="cs-chip">PostgreSQL</span>
-      <span class="cs-chip">Wikidata</span>
-      <span class="cs-chip">Vercel</span>
     </div>
   </div>
 </section>
@@ -112,7 +107,7 @@
     </aside>
     <main class="main-col" id="main-content" tabindex="-1">
       <section id="cs-ov" class="cs-section reveal">
-        <p class="section-head">Overview</p>
+        <h2 class="section-head">Overview</h2>
         <p class="overview-text">
           Brandle is <strong>a daily brand-guessing game with two lives</strong>. The first was one semester in a team of four, where I pitched the idea and built the frontend.
           The second started two years later, when <strong>I forked that repo and rebuilt it by myself</strong>. You guess the mystery brand and get color-coded feedback on
@@ -121,7 +116,7 @@
         </p>
       </section>
       <section id="cs-pr" class="cs-section reveal">
-        <p class="section-head">Where it started</p>
+        <h2 class="section-head">Where it started</h2>
         <p class="body-text">
           Brandle started as a class project for CS 222: Software Design Lab at the University of Illinois at Urbana-Champaign, and it very nearly didn't happen.
           Our assignment was to build an original full-stack application that was fun and interesting. I came in with a few pitches: a Spotify playlist generator
@@ -135,7 +130,7 @@
         </p>
       </section>
       <section id="cs-tm" class="cs-section reveal">
-        <p class="section-head">Four people, one semester</p>
+        <h2 class="section-head">Four people, one semester</h2>
         <p class="body-text">
           We split the work the way most class teams do. Two teammates built the Node backend: an Express API, a Sequelize model on a local MySQL database,
           and the tests. One owned the brand dataset and wrote the insert scripts that loaded it. <strong>I owned the frontend.</strong> I set up the React project, laid out the
@@ -149,7 +144,7 @@
         </p>
       </section>
       <section id="cs-ba" class="cs-section reveal">
-        <p class="section-head">Picking it back up</p>
+        <h2 class="section-head">Picking it back up</h2>
         <p class="body-text">
           <strong>Two years later, in April 2026, I forked the repo</strong> to see whether I could take Brandle past where the class left it. I was a very different developer by then,
           and the codebase felt like someone else's, even the parts I wrote. Recognizing my own components didn't help me remember <em>why</em> I'd written them
@@ -179,7 +174,7 @@
         </div>
       </section>
       <section id="cs-in" class="cs-section reveal">
-        <p class="section-head">Inside Brandle</p>
+        <h2 class="section-head">Inside Brandle</h2>
         <div class="cs-panel">
           <p class="cs-panel-eyebrow">Setting up</p>
           <div class="cs-panel-grid">
@@ -228,7 +223,7 @@
         </div>
       </section>
       <section id="cs-hl" class="cs-section reveal">
-        <p class="section-head">Highlights</p>
+        <h2 class="section-head">Highlights</h2>
         <ul class="highlights">
           <li class="highlight-item"><span class="h-num">01</span><p class="h-text">
             <strong>Five signals per guess:</strong> green for exact, yellow for close, and arrows pointing higher or lower on the numbers. A warmer/colder
@@ -253,7 +248,7 @@
         </ul>
       </section>
       <section id="cs-uh" class="cs-section reveal">
-        <p class="section-head">Under the hood</p>
+        <h2 class="section-head">Under the hood</h2>
         <p class="body-text">
           <strong>The daily puzzle doesn't need a server.</strong> The puzzle number is just the count of days since January 1, 2026, and that number, modulo the brand count,
           picks the answer. Every player gets the same brand without a "today's puzzle" row, a cron job, or anything else to keep in sync. Unlimited and
@@ -320,7 +315,7 @@
         </details>
       </section>
       <section id="cs-rf" class="cs-section reveal">
-        <p class="section-head">Reflection</p>
+        <h2 class="section-head">Reflection</h2>
         <p class="body-text">
           Brandle was <strong>the first project I built with a team, and the first full-stack app I helped ship</strong>. The class taught me the team side of software:
           branches, pull requests, splitting up work, and merging someone else's code into mine the night before a deadline. The fork taught me the other side:
@@ -340,7 +335,7 @@
         </p>
       </section>
       <section id="cs-ts" class="cs-section reveal">
-        <p class="section-head">Tech stack</p>
+        <h2 class="section-head">Tech stack</h2>
         <div class="stack-list">
           <span class="stack-tag">React 18</span><span class="stack-tag">React Router</span><span class="stack-tag">Supabase</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Edge Functions</span><span class="stack-tag">Wikidata SPARQL</span><span class="stack-tag">GitHub Actions</span><span class="stack-tag">JavaScript</span><span class="stack-tag">MUI</span><span class="stack-tag">Vercel</span>
         </div>
