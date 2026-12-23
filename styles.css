@@ -2682,6 +2682,16 @@ body.case-study-page.theme-holoorbits {
   margin-bottom: 56px;
 }
 
+/* Key phrases are underlined in the project's folder color. It is pale,
+   so the line is thicker than a normal underline to stay visible. */
+.case-study-page .main-col strong {
+  font-weight: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--band);
+  text-decoration-thickness: 0.12em;
+  text-underline-offset: 0.18em;
+}
+
 .case-study-page .callout {
   font-family: 'Instrument Serif', serif;
   font-size: clamp(28px, 3.2vw, 34px);
